@@ -1,0 +1,12 @@
+export const categories = ['Все товары', 'Лекарства', 'Витамины', 'Для детей', 'Медицинские изделия', 'Уход'];
+
+export const products = [
+  { id: 1, name: 'Парацетамол', description: 'Таблетки, 500 мг · 20 шт.', category: 'Лекарства', price: 85, badge: 'Популярное', color: 'mint', image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=640&q=85', alt: 'Упаковка лекарственного средства' },
+  { id: 2, name: 'Витамин C', description: 'Аскорбиновая кислота · 50 шт.', category: 'Витамины', price: 210, badge: 'Витамины', color: 'peach', image: 'https://images.unsplash.com/photo-1616671276441-2f2c277b8bf5?auto=format&fit=crop&w=640&q=85', alt: 'Баночка витаминов' },
+  { id: 3, name: 'Детский крем', description: 'Нежный уход · 75 мл', category: 'Для детей', price: 195, badge: 'Для малышей', color: 'lavender', image: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=640&q=85', alt: 'Средство для ухода за кожей' },
+  { id: 4, name: 'Термометр', description: 'Электронный · с гибким наконечником', category: 'Медицинские изделия', price: 520, badge: 'В наличии', color: 'blue', image: 'https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=640&q=85', alt: 'Медицинские принадлежности' },
+  { id: 5, name: 'Омега-3', description: 'Рыбий жир · 60 капсул', category: 'Витамины', price: 690, badge: 'Витамины', color: 'mint', image: 'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=640&q=85', alt: 'Баночка пищевой добавки' },
+  { id: 6, name: 'Антисептик', description: 'Для рук · 100 мл', category: 'Уход', price: 145, badge: 'Уход', color: 'blue', image: 'https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=640&q=85', alt: 'Флакон средства гигиены' },
+  { id: 7, name: 'Бинт стерильный', description: 'Медицинский · 5 м × 10 см', category: 'Медицинские изделия', price: 65, badge: 'В наличии', color: 'peach', image: 'https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=640&q=85', alt: 'Медицинский бинт' },
+  { id: 8, name: 'Шампунь детский', description: 'Мягкое очищение · 200 мл', category: 'Для детей', price: 280, badge: 'Для малышей', color: 'lavender', image: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=640&q=85', alt: 'Детское средство для ухода' },
+];
